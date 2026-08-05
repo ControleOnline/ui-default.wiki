@@ -3,3 +3,7 @@
 * [Wiki complementar](https://github.com/ControleOnline/api-community/wiki)
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
+
+* [Default components](Default-Components)
+* [DefaultTable](DefaultTable)
+* [DefaultForm](DefaultForm)

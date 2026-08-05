@@ -48,3 +48,13 @@ Home base da wiki tecnica do submodulo `ui-default`.
 ## Contexto
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
+
+## Documentação técnica (por categoria)
+
+### Componentes Default*
+
+- [Índice da família Default*](Default-Components)
+- [DefaultTable](DefaultTable)
+- [DefaultForm](DefaultForm)
+- [DefaultInput e DefaultSelect](DefaultInput-e-DefaultSelect)
+- [Contrato de colunas](Contrato-de-colunas)
